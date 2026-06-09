@@ -16,8 +16,6 @@ I build and ship AI systems end-to-end — from data pipelines and deep learning
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/mohammad-bagheri-9a3a7922a/
-- GitHub: https://github.com/Mohammadbk93
-
 ---
 
-*Open to conversations on AI engineering and MLOps — especially around on-prem and hybrid ML infrastructure.*
+*Open to conversations on AI engineering and MLOps — especially around on-prem and hybrid ML infrastructure. Honestly this type of conversation makes my day 😄.*
