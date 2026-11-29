@@ -12,7 +12,6 @@ I build and ship AI systems end-to-end — from data pipelines and deep learning
 
 **The value layer is fine-tuning, not training from scratch.** Thousands of strong pre-trained engines already exist. The competitive edge belongs to engineers who can shape, specialize, and ship them — LoRA / QLoRA, RAG, agentic orchestration — for specific business problems.
 
-
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/in/mohammad-bagheri-9a3a7922a/
