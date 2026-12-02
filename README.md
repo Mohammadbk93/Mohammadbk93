@@ -1,6 +1,6 @@
 # Mohammad Bagheri
 
-**AI Engineer & Data Scientist** — Bologna, Italy
+**AI Engineer** — Bologna, Italy
 
 I build and ship AI systems end-to-end — from data pipelines and deep learning models to LLM-powered agents and the deployment layer underneath. MSc in Electronics for Intelligent Systems, Big Data & IoT, University of Bologna.
 
