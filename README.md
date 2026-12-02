@@ -9,20 +9,26 @@ I build and ship AI systems end-to-end — from data pipelines and deep learning
 ## Publication
 
 ### Industrial Distribution Digitalization
-<img align="left" src="https://github.com/user-attachments/assets/a732044a-1ccb-4ee1-965b-c4c8816530c5" width="130" alt="Book Cover" />
 
-Exploring the intersection of industrial distribution,
-digital transformation, data analytics, automation,
-and artificial intelligence.
+*Digital Transformation in Industrial Manufacturing & Distribution*
 
-Drawing on my professional experience in the industrial
-sector, this book connects business processes with modern
-data and AI technologies to improve operational efficiency
-and support data-driven decision-making.
+<img align="left" src="https://github.com/user-attachments/assets/a732044a-1ccb-4ee1-965b-c4c8816530c5" width="160" alt="Book Cover" />
 
-**[Read the Book](https://zenodo.org/records/24484444)**
+Exploring how industrial manufacturers and distributors can leverage
+data analytics, artificial intelligence, automation, and digital
+technologies to optimize business processes, improve operational
+efficiency, and support strategic decision-making.
+
+Drawing on my professional experience in the industrial sector,
+this book bridges the gap between traditional industrial operations
+and modern data-driven technologies.
+
+**[Read the Book](BOOK_URL)**
 
 <br clear="all" />
+
+---
+
 
 ---
 
