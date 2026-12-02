@@ -9,10 +9,7 @@ I build and ship AI systems end-to-end — from data pipelines and deep learning
 ## Publication
 
 ### Industrial Distribution Digitalization
-
-<img align="left" src="[./assets/book-cover.png](https://github.com/user-attachments/assets/a732044a-1ccb-4ee1-965b-c4c8816530c5)" width="130" />
-
-<img width="2098" height="2996" alt="Book_Cover" src="https://github.com/user-attachments/assets/a732044a-1ccb-4ee1-965b-c4c8816530c5" />
+<img align="left" src="https://github.com/user-attachments/assets/a732044a-1ccb-4ee1-965b-c4c8816530c5" width="130" alt="Book Cover" />
 
 Exploring the intersection of industrial distribution,
 digital transformation, data analytics, automation,
