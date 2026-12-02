@@ -6,6 +6,30 @@ I build and ship AI systems end-to-end — from data pipelines and deep learning
 
 ---
 
+---
+
+## Publication
+
+### Industrial Distribution Digitalization
+
+<img align="left" src="./assets/book-cover.png" width="130" />
+
+Exploring the intersection of industrial distribution,
+digital transformation, data analytics, automation,
+and artificial intelligence.
+
+Drawing on my professional experience in the industrial
+sector, this book connects business processes with modern
+data and AI technologies to improve operational efficiency
+and support data-driven decision-making.
+
+**[Read the Book](https://zenodo.org/records/24484444)**
+
+<br clear="all" />
+
+---
+
+
 ## How I see the space
 
 **On-prem is becoming the default for serious AI.** NVIDIA's Grace Blackwell-class superchips, open-weight LLMs (LLaMA, Mistral, Qwen) closing the gap on closed models, and tightening EU data-sovereignty rules are flipping the economics. I'm actively researching the practical side — GPU economics, open-source serving (vLLM, Ollama, TGI), and what MLOps looks like when the GPU lives in-house instead of on someone else's account.
