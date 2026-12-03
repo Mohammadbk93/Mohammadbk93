@@ -29,8 +29,6 @@ and modern data-driven technologies.
 
 ---
 
----
-
 
 ## How I see the space
 
